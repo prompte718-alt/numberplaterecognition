@@ -1,0 +1,29 @@
+"""
+Example Configuration Override
+Copy to config_override.py and modify as needed
+"""
+
+# Image Processing Parameters (Override defaults)
+# GRAYSCALE_ENABLED = True
+# GAUSSIAN_BLUR_KERNEL = (5, 5)
+# CANNY_THRESHOLD_1 = 100
+# CANNY_THRESHOLD_2 = 200
+
+# Plate Detection Parameters
+# MIN_PLATE_AREA = 500
+# MAX_PLATE_AREA = 30000
+# PLATE_ASPECT_RATIO_MIN = 2.0
+# PLATE_ASPECT_RATIO_MAX = 6.0
+
+# OCR Parameters
+# OCR_LANGUAGE = 'eng'
+# MIN_CONFIDENCE_SCORE = 60
+
+# Processing Options
+# PROCESS_VIDEO_FPS_SKIP = 5
+# ENABLE_DEBUG_OUTPUT = True
+# SAVE_INTERMEDIATE_RESULTS = False
+
+# Custom Tesseract Path (Windows)
+# import pytesseract
+# pytesseract.pytesseract.pytesseract_cmd = r'C:\Program Files\Tesseract-OCR\tesseract.exe'
